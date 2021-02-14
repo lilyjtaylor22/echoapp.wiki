@@ -4,6 +4,16 @@ We're using **WebGazer** for eye tracking:
 
 https://webgazer.cs.brown.edu/
 
-RobotJS to control the pointer: 
+**RobotJS** to control the pointer: 
 
 http://robotjs.io/docs/
+
+**Electron** for app development and deployment: 
+
+https://www.electronjs.org/
+
+**Microsoft Azure** for speech to text capabilities:  
+
+https://azure.microsoft.com/en-us/
+
+
